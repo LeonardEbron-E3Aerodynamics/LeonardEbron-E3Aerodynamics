@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Founder & Principal Systems Engineer — E3 Aerodynamics™ (Epic Endeavors Engineering)</strong><br/>
-  Orangevale, CA • B.S. Computer Science • Hardware, Firmware & Autonomous Mobility Systems
+  Folsom, CA • B.S. Computer Science • Hardware, Firmware & Autonomous Mobility Systems
 </p>
 
 ---
